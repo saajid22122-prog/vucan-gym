@@ -1,0 +1,15 @@
+.plasma-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+    /* Let clicks pass through to Lanyards unless mouseInteractive needs events - shader uses window/container events */
+}
+
+.plasma-container canvas {
+    width: 100%;
+    height: 100%;
+}

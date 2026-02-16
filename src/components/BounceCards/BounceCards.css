@@ -1,0 +1,31 @@
+.bounceCardsContainer {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* width/height controlled by props/inline styles, but defaults useful */
+}
+
+.bounce-card {
+    position: absolute;
+    width: 200px;
+    aspect-ratio: 0.75;
+    /* Taller card aspect ratio for fitness images */
+    border: 3px solid rgba(200, 165, 95, 0.5);
+    /* Gold border */
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background: #000;
+}
+
+.bounce-card .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 0.3s;
+}
+
+.bounce-card:hover .image {
+    filter: brightness(1.2);
+}
